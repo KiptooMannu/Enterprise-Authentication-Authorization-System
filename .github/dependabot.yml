@@ -1,0 +1,26 @@
+version: 2
+updates:
+  - package-ecosystem: maven
+    directory: "/"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: docker
+    directory: "/"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: maven
+    directory: "/backend"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: docker
+    directory: "/backend"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/frontend"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: docker
+    directory: "/frontend"
+    schedule:
+      interval: "daily"
